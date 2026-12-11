@@ -1,6 +1,6 @@
-# Sahithigoud_AI_For_Business_Portfolio
-Applied AI Solutions for Business & Technology
-Reflection
+# Applied AI Solutions for Business & Technology<br>
+***Sahithigoud***<br>
+## Reflection<br>
 
 Throughout this course, I learned several important concepts related to Artificial Intelligence, Machine Learning, and Data Science. Each module helped me understand how machine learning algorithms work and how they can be applied to solve real-world business problems.
 
@@ -40,11 +40,11 @@ Dimensionality reduction is useful when working with large datasets because it h
 
 Overall, these projects improved my problem-solving and analytical skills and gave me a stronger foundation for applying machine learning techniques to real-world business and technology problems.
 
-AI Statement
+***AI Statement***
 
 I used Generative AI as a supporting tool while completing these projects. It helped me understand difficult concepts, clarify machine learning topics, troubleshoot coding errors, and explore different approaches to solving problems. I also used it to improve my understanding of Python code and the algorithms covered in the course. However, I reviewed the explanations and code, worked through the assignments, and used the projects as learning opportunities to improve my own knowledge. Generative AI was helpful as a learning assistant, but understanding the concepts and interpreting the results were important parts of my learning process.
 
-Projects Completed in This Course:<br>
+## Projects Completed in This Course:<br>
 
 Project 1 Chapter 1: Machine Learning Review<br>
 
@@ -60,6 +60,6 @@ Project 6 Chapter 10: Artificial Neural Networks<br>
 
 Project 7 Chapter 16: Natural Language Processing<br>
 
-Link to the Project Notebooks:<br>
+## Link to the Project Notebooks:<br>
 
 https://drive.google.com/drive/folders/1NdmD3htNrro_aWaVzTPNtxVYl8hylYxm?usp=sharing
