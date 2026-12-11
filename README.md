@@ -1,5 +1,5 @@
 # Sahithigoud_AI_For_Business_Portfolio
-Applied AI Solutions for Business &amp; Technology
+Applied AI Solutions for Business & Technology
 Reflection
 
 Throughout this course, I learned several important concepts related to Artificial Intelligence, Machine Learning, and Data Science. Each module helped me understand how machine learning algorithms work and how they can be applied to solve real-world business problems.
